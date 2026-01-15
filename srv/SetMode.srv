@@ -1,0 +1,10 @@
+# Request
+uint8 MODE_MANUAL = 0
+uint8 MODE_AUTO = 1
+uint8 MODE_STANDBY = 2
+
+uint8 mode
+---
+# Response
+bool success
+string message
